@@ -1,0 +1,9 @@
+# Root level exceptions
+.idea/
+.vscode/
+
+# Ignore nested environments/files just in case
+**/.env
+**/venv/
+**/__pycache__/
+**/node_modules/

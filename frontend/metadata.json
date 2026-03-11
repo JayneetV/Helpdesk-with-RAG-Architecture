@@ -1,0 +1,5 @@
+{
+  "name": "AI Helpdesk Prototype",
+  "description": "An AI-powered internal company helpdesk using RAG to answer employee questions and create support tickets.",
+  "requestFramePermissions": []
+}
